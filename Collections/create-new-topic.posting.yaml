@@ -1,0 +1,9 @@
+name: Create New Topic
+method: POST
+url: http://localhost:8080/api/topics
+body:
+  content: New Topic
+  content_type: application/json
+headers:
+- name: content-type
+  value: application/json

@@ -1,0 +1,2 @@
+name: Retrieve All Topics
+url: http://localhost:8080/api/topics/listtopic
